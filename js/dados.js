@@ -1,0 +1,92 @@
+/* OS SEUS TRABALHOS: copie uma linha para acrescentar outro.
+   img: caminho da imagem | link: projecto, demonstração ou vídeo
+   codigo: endereço do GitHub | trecho: pequeno excerto de código */
+const DESTAQUES = [
+  {
+    cat: "Design",
+    titulo: "Cartaz / campanha publicitária",
+    desc: "Peça de comunicação visual para divulgação de produto, serviço ou evento.",
+    img: "assets/cartaz-destaque.jpg",
+    botao: "Ver projecto",
+    link: "",
+  },
+  {
+    cat: "Desenvolvimento",
+    titulo: "Sistema de gestão",
+    desc: "Aplicação para registo, consulta e gestão de informação com base de dados.",
+    img: "assets/sistema-destaque.jpg",
+    botao: "Demonstração",
+    link: "",
+    codigo: "",
+    trecho: "",
+  },
+  {
+    cat: "Redes",
+    titulo: "Instalação ou configuração de rede",
+    desc: "Registo de instalação, organização de cablagem, configuração ou documentação técnica.",
+    img: "assets/rede-destaque.jpg",
+    botao: "Ver projecto",
+    link: "",
+  },
+];
+const TRABALHOS = [
+  {
+    cat: "Design",
+    titulo: "Cartaz publicitário",
+    desc: "Peça promocional para comunicação digital e impressão.",
+    img: "assets/cartaz-01.jpg",
+    botao: "Abrir trabalho",
+    link: "",
+  },
+  {
+    cat: "Design",
+    titulo: "Identidade visual",
+    desc: "Logótipo, elementos gráficos e aplicações de identidade de marca.",
+    img: "assets/marca-01.jpg",
+    botao: "Abrir trabalho",
+    link: "",
+  },
+  {
+    cat: "Desenvolvimento",
+    titulo: "Sistema de gestão",
+    desc: "Interface de aplicação web e funcionalidades de gestão de informação.",
+    img: "assets/sistema-01.jpg",
+    botao: "Demonstração",
+    link: "",
+    codigo: "",
+    trecho: "",
+  },
+  {
+    cat: "Desenvolvimento",
+    titulo: "Convite de casamento digital",
+    desc: "Aplicação web em React e Vite para um casal em Maputo.",
+    img: "assets/convite-01.jpg",
+    botao: "Demonstração",
+    link: "",
+    codigo: "",
+  },
+  {
+    cat: "Redes",
+    titulo: "Infraestrutura de rede",
+    desc: "Fotografia ou esquema de instalação, configuração ou manutenção de rede.",
+    img: "assets/rede-01.jpg",
+    botao: "Documentação",
+    link: "",
+  },
+  {
+    cat: "Suporte",
+    titulo: "Manutenção de equipamentos",
+    desc: "Registo de diagnóstico, intervenção e solução técnica aplicada.",
+    img: "assets/suporte-01.jpg",
+    botao: "Ver projecto",
+    link: "",
+  },
+  {
+    cat: "Multimédia",
+    titulo: "Edição de vídeo",
+    desc: "Vídeo promocional, institucional ou conteúdo para redes sociais.",
+    img: "assets/video-01.jpg",
+    botao: "Ver vídeo",
+    link: "",
+  },
+];
